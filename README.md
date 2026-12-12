@@ -7,7 +7,7 @@ them on the player's controller. Some effects require the optional Pro upgrade.
 
 [View Rumblify on Steam](https://store.steampowered.com/app/5627090/Rumblify/) · [Controller support](#controllers) · [Free and Pro features](#free-pro-and-the-supporter-pack) · [Modding quickstart](#try-it-first)
 
-Hi, I'm Raivy, the developer of Rumblify.
+Hi, I'm Raivy, the developer of Rumblify. I tried to make it as simple and plug & play as possible. Thanks!:)
 
 Say you've found the moment it starts raining in your game. Tell Rumblify how hard it's raining and
 I'll handle the rest in the app. A player with a DualSense can feel the drops through HD haptics.
